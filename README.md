@@ -1,7 +1,9 @@
 # 3.7 Desarrollo de Escenarios VR
 
 **Instituto Tecnológico de Pachuca**
+
 Ingeniería en Sistemas Computacionales
+
 Graficación – 3er Seguimiento
 
 **Docente:** Luis Alejandro Santana Valadez
